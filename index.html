@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorpresota</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="puzzle-screen" class="container">
+        <h1 id="titulo-secreto">Resuelve el rompecabezas</h1>
+        <div id="puzzle" class="puzzle-grid"></div>
+        <p style="font-size: 14px; margin-top: 15px;">Toca una pieza junto al espacio vacío para moverla.</p>
+        
+        <div id="celebration" class="oculto">
+            <h2>¡Lo lograste! 🎉</h2>
+            <div id="confetti-container"></div>
+        </div>
+    </div>
+
+    <div id="envelope-screen" class="container oculto">
+        <h2>¡Tienes un mensaje secreto 🤨 !</h2>
+        <div class="envelope" id="envelope">
+            <div class="flap"></div>
+            <div class="letter"></div>
+        </div>
+        <p>Toca el sobre para abrirlo</p>
+    </div>
+
+    <div id="question-screen" class="container oculto">
+        <img src="https://ih1.redbubble.net/image.5148552854.2417/pp,504x498-pad,600x600,f8f8f8.jpg" alt="Gatito" id="cat-gif">
+        
+        <h1 id="pregunta">¿Quisieras salir a comer algo la siguiente semana?</h1>
+        
+        <div class="botones">
+            <button id="btn-si">Sí, de una</button>
+            <button id="btn-no">No</button>
+        </div>
+
+        <div id="mensaje-final" class="oculto">
+            <h2> Me avisas que día podrías y también si te dan permiso. 😸</h2>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
